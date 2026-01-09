@@ -1,0 +1,16 @@
+.section {
+    padding: var(--padding-section-vert) var(--padding-section-horiz);
+}
+
+.section--home-nav>div {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+}
+
+@media (max-width: 700px) {
+    .section--home-nav>div {
+        grid-template-columns: 1fr;
+        gap: 1.2rem;
+    }
+}

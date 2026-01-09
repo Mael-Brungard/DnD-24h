@@ -1,0 +1,62 @@
+.card--home-nav {
+  display: block;
+  border: 2px solid var(--tonique);
+  border-radius: 14px;
+  text-decoration: none;
+  color: var(--light);
+  transition: 0.2s;
+  position: relative;
+  max-width: 250px;
+  height: 100%;
+  overflow: hidden;
+}
+
+.card--home-nav:hover,
+.card--home-nav:focus {
+  background: #4DB3B5;
+  color: var(--dark);
+  border: 2px solid var(--dark);
+  box-shadow: 0 0 16px var(--tonique), 0 0 0 6px var(--dark);
+}
+
+.card__content {
+  padding: 1rem;
+}
+
+.card__title {
+  font-size: 1.4rem;
+  color: var(--tonique);
+  margin-bottom: 0.5rem;
+}
+
+.card--home-nav:hover .card__title,
+.card--home-nav:focus .card__title {
+  color: var(--dark);
+}
+
+.card__subtitle {
+  font-size: 1rem;
+  color: var(--light);
+  margin: 0;
+}
+
+.card--home-nav:hover .card__subtitle,
+.card--home-nav:focus .card__subtitle {
+  color: var(--dark);
+}
+
+.card__image {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  filter: brightness(0.5) blur(1px);
+}
+
+@media (max-width: 700px) {
+
+  .section--home-nav {
+    padding: 1.2rem 0.5rem;
+  }
+}

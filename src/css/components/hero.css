@@ -1,0 +1,28 @@
+.section--hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('/assets/img/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+    filter: brightness(0.5) blur(2px);
+    box-shadow: inset 0 0 25px var(--grey);
+}
+
+.section--hero {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 300px;
+}
+
+.section--hero__subtitle {
+    max-width: 750px;
+}

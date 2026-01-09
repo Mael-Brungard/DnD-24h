@@ -1,0 +1,14 @@
+@import url('/src/css/base/main.css');
+@import url('/src/css/base/media.css');
+
+@import url('/src/css/layout/footer.css');
+@import url('/src/css/layout/header.css');
+
+@import url('/src/css/utils/variables.css');
+
+@import url('/src/css/vendors/normalize.css');
+
+@import url('/src/css/components/section.css');
+@import url('/src/css/components/hero.css');
+@import url('/src/css/components/card.css');
+@import url('/src/css/components/article.css');

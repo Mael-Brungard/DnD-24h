@@ -1,0 +1,10 @@
+/* Variable collection */
+:root {
+    --tonique: #4DB3B5;
+    --grey: #2d2a26;
+    --dark: #111;
+    --light: #f8f9fa;
+
+    --padding-section-vert: 2.5rem;
+    --padding-section-horiz: 2rem;
+}
