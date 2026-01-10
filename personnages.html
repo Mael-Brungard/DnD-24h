@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/src/css/style.css">
+    <script type="module" src="/src/js/menu.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Niconne&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Quintessential&display=swap" rel="stylesheet">
+    <meta name="description" content="Galerie des personnages de la campagne DnD L'Otage Sans Nom.">
+    <title>Personnages | L'Otage Sans Nom</title>
+</head>
+<body>
+    <div class="menu">
+        <header class="header">
+            <div class="header__titre">
+                <img src="/assets/logo/logo.png" alt="Logo L'Otage Sans Nom" class="header__logo">
+            </div>
+            <nav>
+                <ul class="header__nav">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="histoire.html">Histoire</a></li>
+                    <li><a href="jouer.html">Jouer</a></li>
+                    <li><a href="personnages.html">Personnages</a></li>
+                    <li><a href="propos.html">À propos</a></li>
+                </ul>
+            </nav>
+            <div class="">
+                <button class="header__btn" aria-label="Ouvrir la nav" aria-expanded="false">
+                    <span class="header__btn--bar"></span>
+                    <span class="header__btn--bar"></span>
+                </button>
+            </div>
+        </header>
+        <nav class="nav--mobile">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="histoire.html">Histoire</a></li>
+                <li><a href="jouer.html">Jouer</a></li>
+                <li><a href="personnages.html">Personnages</a></li>
+                <li><a href="propos.html">À propos</a></li>
+            </ul>
+        </nav>
+    </div>
+    <main>
+        <div class="section section--hero">
+            <div class="section--hero__content">
+                <h1 class="section--hero__title" id="personnages">Galerie des personnages</h1>
+                <p class="section--hero__subtitle">Rencontrez les héros, alliés et antagonistes de la campagne L'Otage Sans Nom.</p>
+            </div>
+        </div>
+        <div class="section section--gallery">
+            <div class="perso-gallery-cards">
+                <div class="perso-card">
+                    <img src="/assets/img/david.png" alt="David Malsot" class="perso-card__image" loading="lazy">
+                    <div class="perso-card__content">
+                        <h3 class="perso-card__title">David Malsot</h3>
+                        <p class="perso-card__desc">Le bras armé de Xavier Senente et général de la légion BEM. Toujours accompagné de son fidèle destrier Parcocycle.</p>
+                        <a href="/assets/fiches/david.pdf" class="perso-card__btn" download>Télécharger la fiche</a>
+                    </div>
+                </div>
+                <div class="perso-card">
+                    <img src="/assets/img/lydia.png" alt="Lydia La Rodeuse" class="perso-card__image" loading="lazy">
+                    <div class="perso-card__content">
+                        <h3 class="perso-card__title">Lydia La Rodeuse</h3>
+                        <p class="perso-card__desc">Chef des rebelles, prête à donner sa vie pour sauver le mystérieux otages.</p>
+                        <a href="/assets/fiches/lydia.pdf" class="perso-card__btn" download>Télécharger la fiche</a>
+                    </div>
+                </div>
+                <div class="perso-card">
+                    <img src="/assets/img/christelle.jpg" alt="Christelle Bloch" class="perso-card__image" loading="lazy">
+                    <div class="perso-card__content">
+                        <h3 class="perso-card__title">Christelle Bloch</h3>
+                        <p class="perso-card__desc">Ensorceleuse au service de la divinité Xavier Senente par intérêt personnel.</p>
+                        <a href="/assets/fiches/christelle.pdf" class="perso-card__btn" download>Télécharger la fiche</a>
+                    </div>
+                </div>
+                <div class="perso-card">
+                    <img src="/assets/img/pascal.jpg" alt="Pascal Chatonnay" class="perso-card__image" loading="lazy">
+                    <div class="perso-card__content">
+                        <h3 class="perso-card__title">Pascal Chatonnay</h3>
+                        <p class="perso-card__desc">Maîtresse des arcanes, à la frontière du bien et du mal.</p>
+                        <a href="/assets/fiches/pascal.pdf" class="perso-card__btn" download>Télécharger la fiche</a>
+                    </div>
+                </div>
+                <div class="perso-card">
+                    <img src="/assets/img/couao.jpg" alt="Couao Zotti Kouamvi" class="perso-card__image" loading="lazy">
+                    <div class="perso-card__content">
+                        <h3 class="perso-card__title">Couao Zotti Kouamvi</h3>
+                        <p class="perso-card__desc">Archimage des métadonnés, au service du l'empire. Dans la capitale de Reykjavik</p>
+                    </div>
+                </div>
+                <div class="perso-card">
+                    <img src="/assets/img/lena.jpg" alt="Léna Chatonnay" class="perso-card__image" loading="lazy">
+                    <div class="perso-card__content">
+                        <h3 class="perso-card__title">Léna Chatonnay</h3>
+                        <p class="perso-card__desc">Fermière du village de Franche-Terre.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="footer__container">
+            <nav class="footer__nav" aria-label="Navigation du pied de page">
+                <div class="footer__section">
+                    <h2 class="footer__heading">Navigation</h2>
+                    <div class="footer__columns">
+                        <ul class="footer__list">
+                            <li><a href="index.html" class="footer__link">Accueil</a></li>
+                            <li><a href="histoire.html" class="footer__link">Histoire</a></li>
+                            <li><a href="jouer.html" class="footer__link">Jouer</a></li>
+                            <li><a href="personnages.html" class="footer__link">Personnages</a></li>
+                            <li><a href="propos.html" class="footer__link">À propos</a></li>
+                        </ul>
+                </div>
+            </nav>
+
+            <div class="footer__branding">
+                <img src="/assets/logo/logo.png" alt="Logo" class="footer__logo" loading="lazy">
+                <p class="footer__tagline">
+                Une campagne DnD immersive et palpitante liant mystère et aventure.
+                </p>
+            </div>
+            
+            <div class="footer__legal">
+                <span><strong>Mentions légales</strong></span>
+                <p>Projet réalisé en 2026 dans le cadre d’un exercice pédagogique au département MMi de Montbéliard par la team <a href="propos.html">We Carry The Flame</a></p>
+            </div>
+
+            </nav>
+            <div class="separator-line"></div>
+            <div class="footer__copyright">
+            <ul>
+                <li>2026 We Carry The Flame</li>
+                <li><a href="mailto:mael.brungard@univ-fcomte.fr">Contactez Nous !</a></li>
+                <li><a href="https://www.umlp.fr/" class="footer__copyright-link">Université Marie & Louis Pasteur</a></li>
+            </ul>
+            </div>
+
+        </div>
+    </footer>
+</body>
+</html>

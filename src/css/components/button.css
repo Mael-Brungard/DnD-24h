@@ -1,0 +1,8 @@
+.download-btn {
+    background-color: var(--tonique);
+    color: var(--light);
+    padding: 1rem 2rem;
+    border-radius: 1rem;
+    box-shadow: inset 0 0 5px var(--dark);
+    margin-block: 2rem;
+}

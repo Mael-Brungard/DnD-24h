@@ -14,11 +14,11 @@
 }
 
 .header__titre p {
-    font-size: 2.2rem;
+    font-size: 2rem;
     color: #4DB3B5;
     letter-spacing: 0.1em;
     text-shadow: 2px 2px 0 var(--dark), 0 0 12px var(--tonique);
-    font-family: "Arizonia", cursive;
+    font-family: "Niconne", cursive;
     font-weight: 400;
     font-style: normal;
     margin: 0.5rem;
@@ -36,12 +36,16 @@
     color: #f5e9d4;
     font-size: 1.1rem;
     text-decoration: none;
-    padding: 0.5rem 1.2rem;
     border-radius: 8px;
     border: 2px solid transparent;
     background: rgba(77, 179, 181, 0.08);
     letter-spacing: 0.05em;
     transition: 0.2s;
+    padding: 0.5rem 0;
+
+    a {
+        padding: 0.5rem 1.2rem;
+    }
 }
 
 .header__nav li:hover,
@@ -65,9 +69,10 @@
     width: 32px;
     height: 2px;
     margin: 10px auto;
-    background: #4DB3B5;
+    background: var(--tonique);
     border-radius: 3px;
-    box-shadow: 0 2px 8px #222;
+    box-shadow: 0 2px 8px var(--dark);
+    transition: 0.4s;
 }
 
 .nav--mobile {
@@ -107,6 +112,21 @@
     flex-direction: column;
     gap: 1.2rem;
     align-items: center;
+}
+
+.header__btn[aria-expanded="true"] .header__btn--bar:nth-child(1) {
+    transform: rotate(45deg);
+    margin: 0;
+}
+
+.header__btn[aria-expanded="true"] .header__btn--bar:nth-child(2) {
+    transform: rotate(-45deg) translateY(-2px);
+    margin: 0;
+}
+
+.header__logo {
+    height: 80px;
+    margin-bottom: 2rem;
 }
 
 @media (max-width: 900px) {
