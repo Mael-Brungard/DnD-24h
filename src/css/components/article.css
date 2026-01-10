@@ -106,6 +106,14 @@
         flex-direction: column;
     }
 
+    .story-article__content {
+
+        .story-article__text-container,
+        figure {
+            width: 100%;
+        }
+    }
+
     .home-article__figure {
         width: 100%;
     }
