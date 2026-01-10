@@ -1,9 +1,10 @@
 const upbtn = document.querySelector('.go-up-btn');
-console.log(document.body.scrollHeight, window.innerHeight);
+let scrollValue = 0;
 document.addEventListener('scroll', () => {
-    if (document.body.scrollHeight > window.innerHeight) {
-        upbtn.classList.add = 'go-up-btn--visible';
+    scrollValue = window.scrollY;
+    if (scrollValue > 100) {
+        upbtn.classList.add('go-up-btn--visible');
     } else {
-        upbtn.classList.remove = 'go-up-btn--visible';
+        upbtn.classList.remove('go-up-btn--visible');
     }
 });
